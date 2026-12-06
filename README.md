@@ -1,3 +1,3 @@
 # FileFit
 
-Website for FileFit, the Chrome extension that fits PDFs and photos to the exact size online forms ask for.
+Website and web app for FileFit: fit PDFs and photos to the exact size online forms ask for.
